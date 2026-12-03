@@ -5,8 +5,17 @@
     <link>https://afs-foiling.com/marketplace</link>
     <description>Neue Gebrauchtanzeigen im AFS Foiling Marketplace (inoffizieller Feed)</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:00:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:00:03 GMT</lastBuildDate>
     <atom:link href="https://mariomm.github.io/afs-feed-marketplace/marketplace.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AFS EVO 950 – 950310,00€ [AFS]</title>
+      <link>https://afs-foiling.com/marketplace/cmwt5309k000kl0083tpch8ud</link>
+      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmwt5309k000kl0083tpch8ud</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:03 GMT</pubDate>
+      <category>AFS</category>
+      <description><![CDATA[<p><img src="https://yydw5rfdh5fdpcn0.public.blob.vercel-storage.com/AFS%20EVO%20950%202-aqkEJoAGI3NGJ7tPF5k985e9BArUVk.jpg" alt="AFS EVO 950" width="400"/></p><p><strong>AFS EVO 950</strong></p><ul><li>Price: 950310,00€</li><li>Seller: AFS</li><li>Location: Crozon, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
+      <enclosure url="https://yydw5rfdh5fdpcn0.public.blob.vercel-storage.com/AFS%20EVO%20950%202-aqkEJoAGI3NGJ7tPF5k985e9BArUVk.jpg" length="0" type="image/jpeg"/>
+    </item>
     <item>
       <title>Mât Uhm 85 skinny – 1050,00€ [AFS]</title>
       <link>https://afs-foiling.com/marketplace/cmx4trnv60000kz08j6is9wm7</link>
@@ -78,15 +87,6 @@
       
       <description><![CDATA[<p><strong>My messages</strong></p><ul><li>Market: Europe</li></ul>]]></description>
       
-    </item>
-    <item>
-      <title>AFS fuselage fuselink short – 230,00€ [AFS]</title>
-      <link>https://afs-foiling.com/marketplace/cmwqx8uv70000js08ckw4nbfh</link>
-      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmwqx8uv70000js08ckw4nbfh</guid>
-      <pubDate>Sun, 29 Nov 2026 16:38:57 GMT</pubDate>
-      <category>AFS</category>
-      <description><![CDATA[<p><img src="https://yydw5rfdh5fdpcn0.public.blob.vercel-storage.com/IMG_3675-GOsDs5uvaQU9NGdyfRQUiXonszluBr.jpg" alt="AFS fuselage fuselink short" width="400"/></p><p><strong>AFS fuselage fuselink short</strong></p><ul><li>Price: 230,00€</li><li>Seller: AFS</li><li>Location: Quimper, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
-      <enclosure url="https://yydw5rfdh5fdpcn0.public.blob.vercel-storage.com/IMG_3675-GOsDs5uvaQU9NGdyfRQUiXonszluBr.jpg" length="0" type="image/jpeg"/>
     </item>
     <item>
       <title>Afs Enduro 900 – 900500,00€ [AFS]</title>
