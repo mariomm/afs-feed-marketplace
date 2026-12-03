@@ -5,9 +5,6 @@
   "https://afs-foiling.com/marketplace/messages": {
     "firstSeen": "2026-11-29T16:38:57.807Z"
   },
-  "https://afs-foiling.com/marketplace/cmwqx8uv70000js08ckw4nbfh": {
-    "firstSeen": "2026-11-29T16:38:57.807Z"
-  },
   "https://afs-foiling.com/marketplace/cmwpe9t0e0000l50822s5t26u": {
     "firstSeen": "2026-11-29T16:38:57.807Z"
   },
@@ -43,5 +40,8 @@
   },
   "https://afs-foiling.com/marketplace/cmx4lcqt20000ld08qk83mv30": {
     "firstSeen": "2026-12-02T07:00:02.694Z"
+  },
+  "https://afs-foiling.com/marketplace/cmwt5309k000kl0083tpch8ud": {
+    "firstSeen": "2026-12-03T07:00:03.000Z"
   }
 }
