@@ -5,8 +5,17 @@
     <link>https://afs-foiling.com/marketplace</link>
     <description>Neue Gebrauchtanzeigen im AFS Foiling Marketplace (inoffizieller Feed)</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:00:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:00:03 GMT</lastBuildDate>
     <atom:link href="https://mariomm.github.io/afs-feed-marketplace/marketplace.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MAT ADVANCED FUSELINK 80 UHM DEMO GRADE A – 1000,00€</title>
+      <link>https://afs-foiling.com/marketplace/cmx8qmc2d0002jk08pj9goqq2</link>
+      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmx8qmc2d0002jk08pj9goqq2</guid>
+      <pubDate>Sat, 05 Dec 2026 07:00:03 GMT</pubDate>
+      
+      <description><![CDATA[<p><img src="https://lv46yoadkchnwlu1.public.blob.vercel-storage.com/occasion-1796373856758-FtQvFbvYGZ4aZYVpSzfMSLh572qRJw.jpg" alt="MAT ADVANCED FUSELINK 80 UHM DEMO GRADE A" width="400"/></p><p><strong>MAT ADVANCED FUSELINK 80 UHM DEMO GRADE A</strong></p><ul><li>Price: 1000,00€</li><li>Location: Pencran, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
+      <enclosure url="https://lv46yoadkchnwlu1.public.blob.vercel-storage.com/occasion-1796373856758-FtQvFbvYGZ4aZYVpSzfMSLh572qRJw.jpg" length="0" type="image/jpeg"/>
+    </item>
     <item>
       <title>AFS EVO 950 – 950310,00€ [AFS]</title>
       <link>https://afs-foiling.com/marketplace/cmwt5309k000kl0083tpch8ud</link>
@@ -15,15 +24,6 @@
       <category>AFS</category>
       <description><![CDATA[<p><img src="https://yydw5rfdh5fdpcn0.public.blob.vercel-storage.com/AFS%20EVO%20950%202-aqkEJoAGI3NGJ7tPF5k985e9BArUVk.jpg" alt="AFS EVO 950" width="400"/></p><p><strong>AFS EVO 950</strong></p><ul><li>Price: 950310,00€</li><li>Seller: AFS</li><li>Location: Crozon, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
       <enclosure url="https://yydw5rfdh5fdpcn0.public.blob.vercel-storage.com/AFS%20EVO%20950%202-aqkEJoAGI3NGJ7tPF5k985e9BArUVk.jpg" length="0" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Mât Uhm 85 skinny – 1050,00€ [AFS]</title>
-      <link>https://afs-foiling.com/marketplace/cmx4trnv60000kz08j6is9wm7</link>
-      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmx4trnv60000kz08j6is9wm7</guid>
-      <pubDate>Wed, 02 Dec 2026 07:00:02 GMT</pubDate>
-      <category>AFS</category>
-      <description><![CDATA[<p><img src="https://yydw5rfdh5fdpcn0.public.blob.vercel-storage.com/IMG_5470-VAiDtZDPTy9zTcLuNiFaPao02zzRdo.jpg" alt="Mât Uhm 85 skinny" width="400"/></p><p><strong>Mât Uhm 85 skinny</strong></p><ul><li>Price: 1050,00€</li><li>Seller: AFS</li><li>Location: Loctudy, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
-      <enclosure url="https://yydw5rfdh5fdpcn0.public.blob.vercel-storage.com/IMG_5470-VAiDtZDPTy9zTcLuNiFaPao02zzRdo.jpg" length="0" type="image/jpeg"/>
     </item>
     <item>
       <title>AILE AVANT ENDURO 1300 DEMO GRADE A – 580,00€</title>
