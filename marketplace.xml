@@ -5,16 +5,25 @@
     <link>https://afs-foiling.com/marketplace</link>
     <description>Neue Gebrauchtanzeigen im AFS Foiling Marketplace (inoffizieller Feed)</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:00:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:00:03 GMT</lastBuildDate>
     <atom:link href="https://mariomm.github.io/afs-feed-marketplace/marketplace.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>STAB U-CRUISER 220 DEMO GRADE A – 120,00€</title>
-      <link>https://afs-foiling.com/marketplace/cmxxf7cnj017nmz0yq68vt052</link>
-      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmxxf7cnj017nmz0yq68vt052</guid>
-      <pubDate>Sun, 27 Dec 2026 07:00:02 GMT</pubDate>
+      <title>AILE AVANT ENDURO 1600 GLT DEMO GRADE A – 600,00€</title>
+      <link>https://afs-foiling.com/marketplace/cmy8ukksp0251sa0yugfafmox</link>
+      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmy8ukksp0251sa0yugfafmox</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:03 GMT</pubDate>
       
-      <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion-1797866335980-_IIwS87nXuorYUIA.jpg" alt="STAB U-CRUISER 220 DEMO GRADE A" width="400"/></p><p><strong>STAB U-CRUISER 220 DEMO GRADE A</strong></p><ul><li>Price: 120,00€</li><li>Location: Pencran, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
-      <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion-1797866335980-_IIwS87nXuorYUIA.jpg" length="0" type="image/jpeg"/>
+      <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion-1798557232248--61AgyjC2gAH5umK.jpg" alt="AILE AVANT ENDURO 1600 GLT DEMO GRADE A" width="400"/></p><p><strong>AILE AVANT ENDURO 1600 GLT DEMO GRADE A</strong></p><ul><li>Price: 600,00€</li><li>Location: Pencran, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
+      <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion-1798557232248--61AgyjC2gAH5umK.jpg" length="0" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>AFS FLYER 1500 – 1500260,00€ [AFS]</title>
+      <link>https://afs-foiling.com/marketplace/cmy335jbm01wksa0y4tee7cz7</link>
+      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmy335jbm01wksa0y4tee7cz7</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:03 GMT</pubDate>
+      <category>AFS</category>
+      <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion/listing/1000015092-fOeELLnDNdGEMVrh.jpg" alt="AFS FLYER 1500" width="400"/></p><p><strong>AFS FLYER 1500</strong></p><ul><li>Price: 1500260,00€</li><li>Seller: AFS</li><li>Location: Plouha, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
+      <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion/listing/1000015092-fOeELLnDNdGEMVrh.jpg" length="0" type="image/jpeg"/>
     </item>
     <item>
       <title>AFS PURE900 V1 – 1299,00€ [AFS]</title>
@@ -69,15 +78,6 @@
       <category>AFS</category>
       <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion/listing/img-0843-4jG4uZwb8qcfIRFD.jpg" alt="Enduro 700" width="400"/></p><p><strong>Enduro 700</strong></p><ul><li>Price: 700390,00€</li><li>Seller: AFS</li><li>Location: Brest, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
       <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion/listing/img-0843-4jG4uZwb8qcfIRFD.jpg" length="0" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>AFS enduro 900 – 900390,00€ [AFS]</title>
-      <link>https://afs-foiling.com/marketplace/cmxnwfiln00vbo60yyv8z7zc3</link>
-      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmxnwfiln00vbo60yyv8z7zc3</guid>
-      <pubDate>Wed, 23 Dec 2026 07:00:02 GMT</pubDate>
-      <category>AFS</category>
-      <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion/listing/img-0845-ZPXnGOAgljJxqpT9.jpg" alt="AFS enduro 900" width="400"/></p><p><strong>AFS enduro 900</strong></p><ul><li>Price: 900390,00€</li><li>Seller: AFS</li><li>Location: Brest, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
-      <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion/listing/img-0845-ZPXnGOAgljJxqpT9.jpg" length="0" type="image/jpeg"/>
     </item>
     <item>
       <title>WhiteBird 5&apos;8&apos;&apos; – $600.00 [AFS]</title>
