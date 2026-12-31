@@ -5,8 +5,17 @@
     <link>https://afs-foiling.com/marketplace</link>
     <description>Neue Gebrauchtanzeigen im AFS Foiling Marketplace (inoffizieller Feed)</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:00:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:03 GMT</lastBuildDate>
     <atom:link href="https://mariomm.github.io/afs-feed-marketplace/marketplace.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AFS Evo 950 – 950320,00€ [AFS]</title>
+      <link>https://afs-foiling.com/marketplace/cmy9a07a802flsa0y0xkptiq0</link>
+      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmy9a07a802flsa0y0xkptiq0</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:03 GMT</pubDate>
+      <category>AFS</category>
+      <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion/listing/1000046235-Buq4zPLD1A-JfAZU.jpg" alt="AFS Evo 950" width="400"/></p><p><strong>AFS Evo 950</strong></p><ul><li>Price: 950320,00€</li><li>Seller: AFS</li><li>Location: Douarnenez, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
+      <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion/listing/1000046235-Buq4zPLD1A-JfAZU.jpg" length="0" type="image/jpeg"/>
+    </item>
     <item>
       <title>AILE AVANT ENDURO 1600 GLT DEMO GRADE A – 600,00€</title>
       <link>https://afs-foiling.com/marketplace/cmy8ukksp0251sa0yugfafmox</link>
@@ -53,12 +62,12 @@
       <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion-1797926967837-_1VElcsEggfcux3f.jpg" length="0" type="image/jpeg"/>
     </item>
     <item>
-      <title>MAT ALPHA DEMO GRADE A – 150,00€</title>
+      <title>MAT ALPHA 75 DEMO GRADE A – 150,00€</title>
       <link>https://afs-foiling.com/marketplace/cmxyf7rxt070amz0yxkhzffzh</link>
       <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmxyf7rxt070amz0yxkhzffzh</guid>
       <pubDate>Wed, 23 Dec 2026 07:00:02 GMT</pubDate>
       
-      <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion-1797926829268-RoeYRopqBGqSPbz_.jpg" alt="MAT ALPHA DEMO GRADE A" width="400"/></p><p><strong>MAT ALPHA DEMO GRADE A</strong></p><ul><li>Price: 150,00€</li><li>Location: Pencran, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
+      <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion-1797926829268-RoeYRopqBGqSPbz_.jpg" alt="MAT ALPHA 75 DEMO GRADE A" width="400"/></p><p><strong>MAT ALPHA 75 DEMO GRADE A</strong></p><ul><li>Price: 150,00€</li><li>Location: Pencran, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
       <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion-1797926829268-RoeYRopqBGqSPbz_.jpg" length="0" type="image/jpeg"/>
     </item>
     <item>
@@ -87,15 +96,6 @@
       <category>AFS</category>
       <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/IMG_0837-pKzeowEGo4oV0cFsVED4R0OooG8hOn.jpg" alt="WhiteBird 5&apos;8&apos;&apos;" width="400"/></p><p><strong>WhiteBird 5&apos;8&apos;&apos;</strong></p><ul><li>Price: $600.00</li><li>Seller: AFS</li><li>Location: Norfolk, VA, États-UnisBuy</li><li>Market: United States</li></ul>]]></description>
       <enclosure url="https://tickets.afs-foiling.com/f/sav/IMG_0837-pKzeowEGo4oV0cFsVED4R0OooG8hOn.jpg" length="0" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>STAB ADVANCED ULTRA GLIDE 39 DEMO GRADE A – 180,00€</title>
-      <link>https://afs-foiling.com/marketplace/cmxxgho8q01c9mz0yqotz7kcw</link>
-      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmxxgho8q01c9mz0yqotz7kcw</guid>
-      <pubDate>Tue, 22 Dec 2026 07:00:03 GMT</pubDate>
-      
-      <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion-1797868501869-BoK1GfAi8Tgl326E.jpg" alt="STAB ADVANCED ULTRA GLIDE 39 DEMO GRADE A" width="400"/></p><p><strong>STAB ADVANCED ULTRA GLIDE 39 DEMO GRADE A</strong></p><ul><li>Price: 180,00€</li><li>Location: Pencran, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
-      <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion-1797868501869-BoK1GfAi8Tgl326E.jpg" length="0" type="image/jpeg"/>
     </item>
     <item>
       <title>STAB U-SURF 150 DEMO GRADE A – 160,00€</title>
