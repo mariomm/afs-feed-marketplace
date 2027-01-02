@@ -5,8 +5,17 @@
     <link>https://afs-foiling.com/marketplace</link>
     <description>Neue Gebrauchtanzeigen im AFS Foiling Marketplace (inoffizieller Feed)</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:00:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:00:02 GMT</lastBuildDate>
     <atom:link href="https://mariomm.github.io/afs-feed-marketplace/marketplace.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>STAB ADVANCED ULTRA GLIDE 41 DEMO GRADE A – 180,00€</title>
+      <link>https://afs-foiling.com/marketplace/cmxxfeu7r019fmz0y0ydrfl4m</link>
+      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmxxfeu7r019fmz0y0ydrfl4m</guid>
+      <pubDate>Sat, 02 Jan 2027 07:00:02 GMT</pubDate>
+      
+      <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion-1797866635773-t8Ix3iTPrjL0vRs8.jpg" alt="STAB ADVANCED ULTRA GLIDE 41 DEMO GRADE A" width="400"/></p><p><strong>STAB ADVANCED ULTRA GLIDE 41 DEMO GRADE A</strong></p><ul><li>Price: 180,00€</li><li>Location: Pencran, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
+      <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion-1797866635773-t8Ix3iTPrjL0vRs8.jpg" length="0" type="image/jpeg"/>
+    </item>
     <item>
       <title>MAT ADVANCED FUSELINK 95 RACE UHM DEMO GRADE A – 1000,00€</title>
       <link>https://afs-foiling.com/marketplace/cmybj0g8f001nlb0y45pbqjmf</link>
@@ -96,15 +105,6 @@
       <category>AFS</category>
       <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion/listing/whatsapp-image-2026-12-21-at-21-56-53-4MUrTA_UW4BA8whw.jpg" alt="PURE HA 1100" width="400"/></p><p><strong>PURE HA 1100</strong></p><ul><li>Price: 1100420,00€</li><li>Seller: AFS</li><li>Location: COLONIA DE SANT PERE, EspagneBuy</li><li>Market: Europe</li></ul>]]></description>
       <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion/listing/whatsapp-image-2026-12-21-at-21-56-53-4MUrTA_UW4BA8whw.jpg" length="0" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Enduro 700 – 700390,00€ [AFS]</title>
-      <link>https://afs-foiling.com/marketplace/cmxnwj5a500vfo60y6ltc05gh</link>
-      <guid isPermaLink="true">https://afs-foiling.com/marketplace/cmxnwj5a500vfo60y6ltc05gh</guid>
-      <pubDate>Wed, 23 Dec 2026 07:00:02 GMT</pubDate>
-      <category>AFS</category>
-      <description><![CDATA[<p><img src="https://tickets.afs-foiling.com/f/sav/occasion/listing/img-0843-4jG4uZwb8qcfIRFD.jpg" alt="Enduro 700" width="400"/></p><p><strong>Enduro 700</strong></p><ul><li>Price: 700390,00€</li><li>Seller: AFS</li><li>Location: Brest, FranceBuy</li><li>Market: Europe</li></ul>]]></description>
-      <enclosure url="https://tickets.afs-foiling.com/f/sav/occasion/listing/img-0843-4jG4uZwb8qcfIRFD.jpg" length="0" type="image/jpeg"/>
     </item>
     <item>
       <title>WhiteBird 5&apos;8&apos;&apos; – $600.00 [AFS]</title>
